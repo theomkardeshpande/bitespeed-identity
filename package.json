@@ -5,7 +5,8 @@
     "scripts": {
         "start": "node src/index.js",
         "dev": "nodemon src/index.js",
-        "db:migrate": "prisma migrate dev"
+        "db:migrate": "prisma migrate dev",
+        "build": "npx prisma generate"
     },
     "dependencies": {
         "@prisma/client": "^5.22.0",
